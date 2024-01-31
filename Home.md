@@ -3,3 +3,4 @@
 این ریپوزیتوری امکان اتصال به درگاه بانک سامان را ایجاد میکند.
 کدها با زبان جاواسکریپت پیاده سازی شده
 
+[نحوه ی ساخت پرداخت جدید](https://github.com/mohsenxad/sep-payment-gateway/wiki/%D9%86%D8%AD%D9%88%D9%87-%DB%8C-%D8%B3%D8%A7%D8%AE%D8%AA-%D9%BE%D8%B1%D8%AF%D8%A7%D8%AE%D8%AA-%D8%AC%D8%AF%DB%8C%D8%AF)
